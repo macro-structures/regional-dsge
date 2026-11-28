@@ -1,0 +1,14 @@
+code,label,unit,reference_year_as_reported,direction,formula
+productivity,GVA per hour worked,GBP,2022,1,100*x/Wales
+exports,Export intensity,%,2021,1,100*x/Wales
+births,New businesses,%,2022,1,100*x/Wales
+low_skills,Low skilled,%,2022,-1,100*Wales/x
+high_skills,High skilled,%,2022,1,100*x/Wales
+active,Active,%,2022,1,100*x/Wales
+illness,Inactive due to illness,%,2022,-1,100*Wales/x
+working_age,Working age,%,2022,1,100*x/Wales
+4g,4G connected,%,2022,1,100*x/Wales
+fibre,Fibre connected,%,2022,1,100*x/Wales
+gfcf,GFCF per job,GBP,2020,1,100*x/Wales
+ict,ICT per job,GBP,2020,1,100*x/Wales
+intangibles,Intangibles per job,GBP,2020,1,100*x/Wales

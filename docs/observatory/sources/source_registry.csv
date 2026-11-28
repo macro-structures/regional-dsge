@@ -1,0 +1,15 @@
+dataset,official_page,required_content,download_status
+TPI scorecard,https://doi.org/10.48420/30030415,ITL1 indicators and denominators,source_identified_not_original_downloaded
+ONS GVA,https://www.ons.gov.uk/economy/grossvalueaddedgva/datasets/nominalandrealregionalgrossvalueaddedbalancedbyindustry,ITL1 SIC GVA current prices and CVM,source_identified_not_original_downloaded
+ONS industry productivity,https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/datasets/industrybyregionlabourproductivity,1998–2019 jobs hours output per hour,source_identified_not_original_downloaded
+ONS regional productivity,https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/datasets/regionalproductivitytimeseries,whole economy,source_identified_not_original_downloaded
+NOMIS BRES,https://www.nomisweb.co.uk/datasets/newbrespub,GB industry employee jobs; NI separate,source_identified_not_original_downloaded
+NISRA,https://www.nisra.gov.uk/,NI industry jobs,source_identified_not_original_downloaded
+ONS BERD,https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/researchanddevelopmentexpenditure/datasets/businessenterpriseresearchanddevelopmentukdesignatedasofficialstatistics,R&D regional and product group; verify cross-tab,source_identified_not_original_downloaded
+ONS regional GFCF,https://www.ons.gov.uk/economy/regionalaccounts/grossdisposablehouseholdincome/datasets/experimentalregionalgrossfixedcapitalformationgfcfestimatesbyassettype,regional asset investment not necessarily industry,source_identified_not_original_downloaded
+HMRC trade,https://www.gov.uk/government/statistical-data-sets/regional-trade-statistics-interactive-analysis,goods by commodity not necessarily industry,source_identified_not_original_downloaded
+UKIS,https://www.gov.uk/government/statistics/uk-innovation-survey-2025-report/uk-innovation-survey-2025-report,innovation survey annex,source_identified_not_original_downloaded
+ASHE,https://www.nomisweb.co.uk/,industry and region earnings availability to verify,source_identified_not_original_downloaded
+Digital sector,https://www.gov.uk/government/statistics/economic-estimates-digital-sector-regional-gross-value-added-2010-to-2024,2010–2024 digital sector,source_identified_not_original_downloaded
+IS-8,https://commonslibrary.parliament.uk/research-briefings/cbp-10439/,priority sectors heterogeneous definitions,source_identified_not_original_downloaded
+Welsh Government,https://www.gov.wales/sites/default/files/publications/2026-04/socio-economic-analysis-local-growth-fund.pdf,figures extracted in observations,source_identified_not_original_downloaded
