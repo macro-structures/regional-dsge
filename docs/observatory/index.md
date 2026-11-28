@@ -1,8 +1,19 @@
+
+
 # Regional Economic Observatory
 
-Inspired by the Welsh Productivity Forum's regional productivity scorecards and the work of Professor Melanie Jones, this interactive radar explorer provides a more intuitive way to compare regional economic structures, identify disparities and uncover new insights.
+Inspired by the innovation and productivity scorecard research of the Wales Productivity Forum and Professor Melanie Jones, this interactive radar explorer offers a more intuitive way to compare regional economies, visualise disparities and uncover new insights.
 
-Researchers, policymakers and the wider public are welcome to explore, use and cite this resource. Feedback, research collaboration and suggestions for further development are particularly welcome.
+**Research inspiration:**
+
+[**Pilot Innovation Scorecard for Local Authority Areas in Wales ↗**](https://www.productivity.ac.uk/news/pilot-innovation-scorecard-for-local-authority-areas-in-wales/)
+
+*The Productivity Institute · Wales Productivity Forum · September 2025*
+
+You are welcome to explore, use and cite this resource. Research collaboration, feedback and suggestions are warmly encouraged.
+
+
+
 
 <div style="text-align:center; margin:32px 0;">
   <a href="https://regional-dsge.pages.dev/observatory/explorer.html"
