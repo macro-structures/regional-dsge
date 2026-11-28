@@ -5,18 +5,18 @@ Explore regional productivity, investment, skills, trade and industrial speciali
 [Open the interactive explorer](https://regional-dsge.pages.dev/observatory/explorer.html)
 
 
-<a href="[explorer.html](https://regional-dsge.pages.dev/observatory/explorer.html)"
+<a href="https://regional-dsge.pages.dev/observatory/explorer.html"
    target="_blank"
    rel="noopener noreferrer"
    style="display:inline-block;
           padding:16px 32px;
           background:#315d9f;
-          color:#fff;
+          color:#ffffff;
           text-decoration:none;
           border-radius:8px;
           font-size:17px;
           font-weight:600;">
-  Launch the interactive explorer ↗
+  Launch the Interactive Observatory ↗
 </a>
 
 
