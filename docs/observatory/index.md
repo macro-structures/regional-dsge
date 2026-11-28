@@ -2,22 +2,24 @@
 
 Explore regional productivity, investment, skills, trade and industrial specialisation using descriptive economic indicators. This resource is separate from the DSGE model and its policy simulations.
 
-[Open the interactive explorer](https://regional-dsge.pages.dev/observatory/explorer.html)
-
-
-<a href="https://regional-dsge.pages.dev/observatory/explorer.html"
-   target="_blank"
-   rel="noopener noreferrer"
-   style="display:inline-block;
-          padding:16px 32px;
-          background:#315d9f;
-          color:#ffffff;
-          text-decoration:none;
-          border-radius:8px;
-          font-size:17px;
-          font-weight:600;">
-  Launch the Interactive Observatory ↗
-</a>
+<div style="text-align:center; margin:32px 0;">
+  <a href="https://regional-dsge.pages.dev/observatory/explorer.html"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="display:inline-block;
+            padding:16px 32px;
+            background:#315d9f;
+            color:#fff;
+            text-decoration:none;
+            border-radius:8px;
+            font-size:17px;
+            font-weight:600;">
+    Launch the Interactive Observatory ↗
+  </a>
+  <p style="color:#808080; font-size:14px; margin-top:12px;">
+    Explore regional productivity · Industrial structure · Economic disparities
+  </p>
+</div>
 
 
 
