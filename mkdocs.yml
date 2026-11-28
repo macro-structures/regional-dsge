@@ -19,7 +19,7 @@ nav:
       - Monte Carlo Power Analysis: results/power.md
       - Variance & Historical Decomposition: results/decomposition.md
       - Impulse Response Functions: results/irfs.md
-
+  - Regional Observatory: observatory/index.md
   - Policy Lab: 
       - Interactive Policy Studio: policy/index.md
       - Policy Briefing: policybriefing/index.md
