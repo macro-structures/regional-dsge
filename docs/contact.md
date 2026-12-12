@@ -15,6 +15,9 @@ Cardiff, United Kingdom
 
 **Academic Profile:** [Cardiff University Official Profile](https://profiles.cardiff.ac.uk/staff/huangq24)
 
+**Google Scholar:** [Google Scholar Profile](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)
+
+
 ---
 
 ## Research Collaboration & Policy Engagement
