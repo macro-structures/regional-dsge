@@ -88,4 +88,5 @@ My teaching covers microeconomics, macroeconomics, econometrics, mathematical an
 
 **[Google Scholar Profile](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)**
 
-**[Explore the Regional Policy Studio](policy/)******
+**[Explore the Regional Policy Studio](policy/)**
+
