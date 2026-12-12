@@ -6,6 +6,9 @@
 **PhD Candidate in Economics**  
 Cardiff Business School | Cardiff University
 
+**Senior Research Assistant (Pool)**  
+Cardiff Metropolitan University
+
 Regional Macroeconomics | Productivity | Innovation | DSGE
 
 I study why economic growth differs across UK regions
@@ -16,7 +19,8 @@ My research develops a three-region DSGE model of
 the UK, distinguishing the North, South, and Wales.
 
 **[About Me](about.md)** |
-**[Official University Profile](https://profiles.cardiff.ac.uk/staff/huangq24)** |
+**[Cardiff University Profile](https://profiles.cardiff.ac.uk/staff/huangq24)** |
+**[Cardiff Met Research Profile](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)** |
 **[Google Scholar](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)** |
 **[Policy Simulations](policy/index.md)**
 
