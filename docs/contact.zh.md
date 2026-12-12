@@ -9,11 +9,15 @@
 
 ---
 
-## 联系信息
+## 联系方式与学术主页
 
 **电子邮箱：** [HuangQ24@cardiff.ac.uk](mailto:HuangQ24@cardiff.ac.uk)
 
-**学术主页：** [卡迪夫大学官方个人主页](https://profiles.cardiff.ac.uk/staff/huangq24)
+**卡迪夫大学：** [官方教职人员主页](https://profiles.cardiff.ac.uk/staff/huangq24)
+
+**卡迪夫城市大学：** [官方研究人员主页](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)
+
+**Google Scholar：** [谷歌学术主页](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)
 
 ---
 
