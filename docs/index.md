@@ -19,9 +19,8 @@ My research develops a three-region DSGE model of
 the UK, distinguishing the North, South, and Wales.
 
 **[About Me](about.md)** |
-**[Cardiff University Profile](https://profiles.cardiff.ac.uk/staff/huangq24)** |
-**[Google Scholar](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)**  
-
+**[Regional Observatory](observatory/)** |
+**[Policy Studio](policy/)**
 ---
 
 
