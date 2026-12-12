@@ -9,11 +9,13 @@ Cardiff, United Kingdom
 
 ---
 
-## Contact Details
+## Contact & Academic Profiles
 
 **Email:** [HuangQ24@cardiff.ac.uk](mailto:HuangQ24@cardiff.ac.uk)
 
-**Academic Profile:** [Cardiff University Official Profile](https://profiles.cardiff.ac.uk/staff/huangq24)
+**Cardiff University:** [Official Staff Profile](https://profiles.cardiff.ac.uk/staff/huangq24)
+
+**Cardiff Metropolitan University:** [Official Research Profile](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)
 
 **Google Scholar:** [Google Scholar Profile](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)
 
