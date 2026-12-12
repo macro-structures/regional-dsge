@@ -9,11 +9,15 @@ Caerdydd, y Deyrnas Unedig
 
 ---
 
-## Manylion Cyswllt
+## Manylion Cyswllt a Phroffiliau Academaidd
 
 **E-bost:** [HuangQ24@cardiff.ac.uk](mailto:HuangQ24@cardiff.ac.uk)
 
-**Proffil Academaidd:** [Proffil Swyddogol Prifysgol Caerdydd](https://profiles.cardiff.ac.uk/staff/huangq24)
+**Prifysgol Caerdydd:** [Proffil Staff Swyddogol](https://profiles.cardiff.ac.uk/staff/huangq24)
+
+**Prifysgol Metropolitan Caerdydd:** [Proffil Ymchwil Swyddogol](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)
+
+**Google Scholar:** [Proffil Google Scholar](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)
 
 ---
 
