@@ -20,9 +20,7 @@ the UK, distinguishing the North, South, and Wales.
 
 **[About Me](about.md)** |
 **[Cardiff University Profile](https://profiles.cardiff.ac.uk/staff/huangq24)** |
-**[Cardiff Met Research Profile](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)** |
 **[Google Scholar](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)** |
-**[Policy Simulations](policy/index.md)**
 
 ---
 
