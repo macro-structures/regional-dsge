@@ -3,10 +3,10 @@
 
 ## Qinhua Huang, FHEA
 
-**PhD Researcher in Economics**  
+**[PhD Researcher in Economics](https://profiles.cardiff.ac.uk/staff/huangq24)**  
 Cardiff Business School | Cardiff University
 
-**Senior Research Assistant (Pool)**  
+**[Senior Research Assistant](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/**   
 Cardiff Metropolitan University
 
 Regional Macroeconomics | Productivity | Innovation | DSGE
