@@ -3,7 +3,7 @@
 
 ## Qinhua Huang, FHEA
 
-**PhD Candidate in Economics**  
+**PhD Researcher in Economics**  
 Cardiff Business School | Cardiff University
 
 **Senior Research Assistant (Pool)**  
