@@ -75,8 +75,13 @@ Mae fy addysgu'n cwmpasu microeconomeg, macroeconomeg, econometreg, dulliau math
 - MSc mewn Economeg Ariannol (gyda Rhagoriaeth), Prifysgol Caerdydd
 - Cymrawd yr Academi Addysg Uwch (FHEA)
 
-## Proffil Academaidd
+ 
 
-[Proffil swyddogol Prifysgol Caerdydd](https://profiles.cardiff.ac.uk/staff/huangq24)
 
-[Archwiliwch y Stiwdio Polisi Rhanbarthol](policy/)
+## Proffiliau Academaidd
+
+**[Prifysgol Caerdydd – Proffil Staff Swyddogol](https://profiles.cardiff.ac.uk/staff/huangq24)**
+
+**[Prifysgol Metropolitan Caerdydd – Proffil Ymchwil](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)**
+
+**[Proffil Google Scholar](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)**
