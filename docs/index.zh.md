@@ -2,8 +2,11 @@
 
 ## Qinhua Huang, FHEA
 
-**经济学博士研究人员**  
+**[经济学博士研究人员](https://profiles.cardiff.ac.uk/staff/huangq24)**  
 卡迪夫商学院 | 卡迪夫大学
+
+**[高级研究助理](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)**  
+卡迪夫城市大学
 
 区域宏观经济学 | 生产率 | 创新 | DSGE
 
@@ -11,10 +14,13 @@
 
 我正在构建一个将英格兰北部、英格兰南部与威尔士区分开来的英国三区域动态随机一般均衡（DSGE）模型。
 
-[关于我](about.md) |
-[卡迪夫大学官方个人主页](https://profiles.cardiff.ac.uk/staff/huangq24) |
-[政策模拟](policy/index.md)
+ 
 
+**[关于我](about.md)** |
+**[区域经济观测平台](observatory/)** |
+**[政策模拟平台](policy/)**
+
+---
 ---
 
 ## 研究目标与方法
