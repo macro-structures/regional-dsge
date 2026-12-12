@@ -19,7 +19,13 @@ Mae'r model yn ymchwilio i anghydraddoldebau rhanbarthol, arloesi, cynhyrchiant,
 
 ## Papurau Gwaith
 
-Bydd papurau gwaith a chanlyniadau ymchwil yn cael eu hychwanegu yma.
+**[Binding Constraints on Welsh Productivity: Innovation and Devolution in a Three-Region DSGE Model](https://carbsecon.com/wp/E2026_16.pdf)**
+
+Qinhua Huang (Rhagfyr 2026)
+
+*Papur Gwaith Economeg Caerdydd, Rhif E2026/16*
+
+[Lawrlwytho'r Papur (PDF)](https://carbsecon.com/wp/E2026_16.pdf) | [Cyfres Papurau Gwaith](https://carbsecon.com/wp/)
 
 
 
