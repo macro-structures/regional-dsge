@@ -10,6 +10,9 @@
 **PhD Researcher in Economics**  
 Cardiff Business School · Cardiff University
 
+**Senior Research Assistant (Pool)**  
+Cardiff Metropolitan University
+
 Fellow of the Higher Education Academy (FHEA)
 
 </div>
