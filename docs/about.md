@@ -78,4 +78,6 @@ My teaching covers microeconomics, macroeconomics, econometrics, mathematical an
 
 [Official Cardiff University Staff Profile](https://profiles.cardiff.ac.uk/staff/huangq24)
 
+[Google Scholar Profile](https://scholar.google.com/citations?user=qw0iftoAAAAJ&hl=en)
+
 [Explore the Regional Policy Studio](policy/)
