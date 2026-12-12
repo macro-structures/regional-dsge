@@ -21,11 +21,17 @@ The model investigates regional disparities,
 innovation, productivity and the transmission of
 national and regional economic policies.
 
+ 
+
 ## Working Papers
 
-Working papers and research outputs will be added here.
+**[Binding Constraints on Welsh Productivity: Innovation and Devolution in a Three-Region DSGE Model](https://carbsecon.com/wp/E2026_16.pdf)**
 
+Qinhua Huang (December 2026)
 
+*Cardiff Economics Working Paper No. E2026/16*
+
+[Download Paper (PDF)](https://carbsecon.com/wp/E2026_16.pdf) | [Working Paper Series](https://carbsecon.com/wp/)
 
 
 
