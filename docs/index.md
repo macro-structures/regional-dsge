@@ -6,7 +6,7 @@
 **[PhD Researcher in Economics](https://profiles.cardiff.ac.uk/staff/huangq24)**  
 Cardiff Business School | Cardiff University
 
-**[Senior Research Assistant](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/**   
+**[Senior Research Assistant](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)**   
 Cardiff Metropolitan University
 
 Regional Macroeconomics | Productivity | Innovation | DSGE
