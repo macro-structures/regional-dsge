@@ -9,6 +9,9 @@
 **Ymchwilydd PhD mewn Economeg**  
 Ysgol Busnes Caerdydd · Prifysgol Caerdydd
 
+**Uwch-gynorthwyydd Ymchwil**  
+Prifysgol Metropolitan Caerdydd
+
 Cymrawd yr Academi Addysg Uwch (FHEA)
 
 </div>
