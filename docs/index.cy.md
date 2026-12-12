@@ -2,19 +2,22 @@
 
 ## Qinhua Huang, FHEA
 
-**Ymchwilydd PhD mewn Economeg**  
+**[Ymchwilydd PhD mewn Economeg](https://profiles.cardiff.ac.uk/staff/huangq24)**  
 Ysgol Busnes Caerdydd | Prifysgol Caerdydd
+
+**[Uwch-gynorthwyydd Ymchwil](https://pure.cardiffmet.ac.uk/en/persons/qinhua-huang/)**  
+Prifysgol Metropolitan Caerdydd
 
 Macroeconomeg Ranbarthol | Cynhyrchiant | Arloesi | DSGE
 
 Rwy'n astudio pam mae twf economaidd yn amrywio rhwng rhanbarthau'r DU, a sut mae polisïau cyllidol ac arloesi yn dylanwadu ar gynhyrchiant rhanbarthol, anghydraddoldeb a datblygu economaidd.
 
-Mae fy ymchwil yn datblygu model Ecwilibriwm Cyffredinol Stocastig Dynamig (DSGE) tri rhanbarth ar gyfer y DU, sy'n gwahaniaethu rhwng Gogledd Lloegr, De Lloegr a Chymru.
+Mae fy ymchwil yn datblygu model Ecwilibriwm Cyffredinol Stocastig Dynamig (DSGE) tri rhanbarth ar gyfer y DU, sy'n gwahaniaethu rhwng y Gogledd, y De a Chymru.
 
-[Amdanaf i](about.md) |
-[Proffil swyddogol y Brifysgol](https://profiles.cardiff.ac.uk/staff/huangq24) |
-[Efelychiadau Polisi](policy/index.md)
-
+ 
+**[Amdanaf i](about.md)** |
+**[Arsyllfa Ranbarthol](observatory/)** |
+**[Stiwdio Polisi](policy/)**
 ---
 
 ## Diben a Methodoleg
