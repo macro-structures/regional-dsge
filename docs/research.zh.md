@@ -19,8 +19,15 @@
 
 ## 工作论文
 
-工作论文和研究成果将陆续发布于此。
+**[Binding Constraints on Welsh Productivity: Innovation and Devolution in a Three-Region DSGE Model](https://carbsecon.com/wp/E2026_16.pdf)**
 
+威尔士生产率的关键约束：三区域 DSGE 模型中的创新与权力下放
+
+Qinhua Huang（2026年12月）
+
+*卡迪夫大学经济学工作论文，编号 E2026/16*
+
+[下载论文（PDF）](https://carbsecon.com/wp/E2026_16.pdf) | [官方工作论文系列](https://carbsecon.com/wp/)
 
 <!--
 
